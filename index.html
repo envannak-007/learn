@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style/main.css">
+</head>
+
+<body>
+    <div class="container-fluid ">
+        <div class="container-fluid head">
+            <div class="block1">
+                <button id="openBtn">☰</button>
+                <div id="sidebar" class="sidebar">
+                    <span id="closeBtn">&times;</span>
+                    <a href="#index" class="page-link">ទំព័រដើម</a>
+                    <a href="#latest" class="page-link">ព័ត៏មានថ្មីៗ</a>
+                    <a href="#society" class="page-link">សង្គម</a>
+                    <li class="nav-item">
+                        <a class="nav-link menuPC" href="#entertainment" class="page-link">កម្សាន្ត</a>
+                    </li>
+                    <a href="#techandSport" class="page-link">បច្ចេកវិទ្យា/កីឡា</a>
+                    <a href="#">ទំនាក់ទំនង</a>
+                </div>
+                <div id="overlay"></div>
+                <img src="./img/logo.png" alt="" style="height: 50px; border-radius: 20px;">
+            </div>
+            <div class="block2">
+                <form action="" class="w-50 ms-auto searchPC">
+                    <input type="text" name="" id="" placeholder="Search" class="rounded-3 border-1 w-100 py-1 px-2">
+                </form>
+                <button id="openSearch"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="openForm"><i class="fa-solid fa-circle-user "></i></button>
+                <button id="darkToggle"><i class="fa-regular fa-sun"></i></button>
+                <div id="searchModal" class="modal">
+                    <div class="modal-content">
+                        <span id="closeSearch" class="d-none">&times;</span>
+                        <input type="text" placeholder="Search..." id="searchInput">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="navmenu">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                    <div class="collapse navbar-collapse">
+                        <ul class="navbar-nav mx-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active menuPC page-link" aria-current="page" href="#index" >ទំព័រដើម</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link menuPC  page-link" href="#latest" >ព័ត៏មានថ្មីៗ</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link menuPC page-link" href="#society" >សង្គម</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link menuPC page-link" href="#entertainment" >កម្សាន្ត</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link menuPC page-link" href="#techandSport" >បច្ចេកវិទ្យា/កីឡា</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <div class="container" id="content">
+        rtgrydedyhbrrdb
+    </div>
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

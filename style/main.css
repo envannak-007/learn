@@ -1,0 +1,244 @@
+@import url('https://fonts.googleapis.com/css2?family=Battambang:wght@100;300;400;700;900&family=Fasthand&family=Freehand&family=Khmer&family=Koh+Santepheap:wght@100;300;400;700;900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Battambang", system-ui;
+}
+
+body {
+    background: #ffffff;
+    color: #000;
+    transition: 0.3s;
+    padding-top: 140px;
+}
+
+.head {
+    position: fixed;
+     top: 0;
+     right: 0px;
+     left: 0;
+    width: 100%;
+    height: auto;
+    display: flex;
+    background-color: #002ea2;
+}
+.navmenu{
+    display: none;
+}
+.head .block1 {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+}
+
+/* sidebar */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 100%;
+    background: #111;
+    padding: 20px;
+    transform: translateX(-100%);
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+.sidebar a {
+    font-size: 20px;
+    display: block;
+    color: white;
+    padding: 10px 0;
+    text-decoration: none;
+}
+
+/* open state */
+.sidebar.active {
+    transform: translateX(0);
+}
+
+/* overlay */
+#overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    z-index: 999;
+}
+
+#overlay.active {
+    display: block;
+}
+
+/* buttons */
+#openBtn {
+    font-size: 24px;
+    padding: 0px 7px;
+    border: 2px solid rgb(201, 198, 198);
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+#closeBtn {
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+}
+
+.block2 {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 10px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    margin: 90px auto;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+}
+
+#openSearch {
+    border: none;
+    background: none;
+    font-size: 24px;
+    color: #ffffff;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.openForm {
+    border: none;
+    background: none;
+    font-size: 24px;
+    color: white;
+}
+
+.searchPC {
+    display: none;
+    font-size: 18px;
+}
+
+body.dark {
+  background-color: #121212;
+  color: white;
+}
+
+/* Example for navbar or card */
+.dark .navbar {
+  background-color: #1e1e1e;
+  color: #000;
+}
+
+.dark .card {
+  background-color: #222;
+  color: white;
+}
+#darkToggle {
+    border: none;
+    background: none;
+    font-size: 24px;
+    color: white;
+}
+
+@media (min-width: 1020px) {
+    .block2 {
+        gap: 15px;
+    }
+
+    .searchPC {
+        display: block;
+    }
+
+    #openBtn,
+    #openSearch {
+        display: none;
+    }
+
+    .menuPC {
+        position: relative;
+        display: inline-block;
+        cursor: pointer;
+        color: rgb(0, 0, 0);
+        font-size: 24PX;
+    }
+
+    .menuPC::before,
+    .menuPC::after {
+        content: "";
+        position: absolute;
+        bottom: 4px;
+        height: 2px;
+        width: 0;
+        background-color: rgb(0, 0, 0);
+        transition: all .3s ease;
+    }
+
+    .menuPC::before {
+        left: 50%;
+    }
+
+    .menuPC::after {
+        right: 50%;
+    }
+
+    .menuPC:hover::before {
+        width: 40%;
+        left: 10;
+    }
+
+    .menuPC:hover::after {
+        width: 40%;
+        right: 10;
+    }
+.head{
+    position: fixed;
+     top: 0;
+     right: 0px;
+     left: 0;
+     z-index: 2000;
+     box-shadow: 0 5px 6px -2px rgba(0, 0, 0, 0.5);
+}
+.navmenu {
+    display: block;
+  position: fixed;
+  top: 70px;
+  left: 0;
+  right: 0;
+  width: 100%;
+  transition: top 0.3s ease;
+  z-index: 1000;
+}
+
+/* ពេលបាត់ */
+.navmenu.hide {
+  top: -100px; /* លាក់ឡើងលើ */
+}
+}
